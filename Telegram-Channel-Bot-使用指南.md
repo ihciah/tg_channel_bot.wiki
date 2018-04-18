@@ -47,11 +47,15 @@ addadmin @IHCIAH_CHANNEL ihciah
 ```
 
 - 添加关注： 普通/超级管理员。指令为 `addfollow @channel_id site_name user_name`，其中`site_name`是预设的网站名, 可选: `twitter`, `tumblr`；`user_name` 即对应网站的用户名。
+样例：
+```
+addfollow @IHCIAH_CHANNEL twitter cchaai
+```
 
 除这些指令外，还可以使用 `delchannel` 删除 channel，`deladmin` 删除普通管理员，`delfollow` 删除关注；`listchannel`, `listadmin`, `listfollow` 分别可以列出 channel，普通管理员和关注用户。
 
 ## 更新频率控制
-默认更新频率为 20 分钟。即每 20 分钟，对每个 channel，每个网站，每个关注用户做一次请求，所以总的请求次数为`channel * site * user`，请注意 Twitter 和 Tumblr 的 API 请求限制，如 Tumblr 的限制为每小时1000次请求，每天5000次请求。
+默认更新频率为 10 分钟。即每 10 分钟，对每个 channel，每个网站，每个关注用户做一次请求，所以总的请求次数为`channel * site * user`，请注意 Twitter 和 Tumblr 的 API 请求限制，如 Tumblr 的限制为每小时1000次请求，每天5000次请求。
 
 你可以使用指令 `setinterval @channel_id site_name t` 控制指定channel指定site的更新频率，`t`为更新间隔秒数。样例：
 ```
