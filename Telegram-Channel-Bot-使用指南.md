@@ -68,5 +68,8 @@ setinterval @IHCIAH_CHANNEL twitter 500
 goback @IHCIAH_CHANNEL twitter 3600
 ```
 
+## 守护进行(Linux)
+安装 `supervisor` ，并将修改后的 [`bot.conf`](https://github.com/ihciah/tg_channel_bot/blob/master/bot.conf) 放在 `/etc/supervisor/conf.d` 中，然后 `sudo supervisorctl reload`。
+
 ## 声明
 本项目禁止商业用途。如有困难请发 issue 或直接[联系我](https://t.me/ihciah)。
