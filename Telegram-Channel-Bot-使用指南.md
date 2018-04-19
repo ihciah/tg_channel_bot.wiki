@@ -1,6 +1,6 @@
 Telegram Channel Bot 是一个支持多平台的 Telegram Channel 推送机器人。
 
-使用该 bot 可以轻松将任意的 Twitter、Tumblr 等平台用户消息流聚合至 Telegram 频道中。
+使用该 Bot 可以轻松将任意的 Twitter、Tumblr 等平台用户消息流聚合至 Telegram 频道中。
 
 该 Bot 支持同时维护多个 Channel，每个 Channel 都支持多个平台，每个平台支持多名关注用户。
 
@@ -34,13 +34,13 @@ Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr �
 ## 控制
 程序运行之后可以接受控制命令。
 
-- 在bot中添加Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的channel的ID（t.me/@channel_id）。**在这一步之前，务必先将Bot添加为Channel管理员**。
+- 在bot中添加 Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的 Channel 的ID（t.me/@channel_id）。**在这一步之前，务必先将 Bot 添加为 Channel 管理员**。
 样例：
 ```
 addchannel @IHCIAH_CHANNEL
 ```
 
-- 给指定Channel添加普通管理员： 需超级管理员权限。指令为 `addadmin @channel_id username`，其中`username`是待添加的管理员的用户名，开头无`@`。普通管理员可以管理本Channel的关注列表。
+- 给指定 Channel 添加普通管理员： 需超级管理员权限。指令为 `addadmin @channel_id username`，其中`username`是待添加的管理员的用户名，开头无`@`。普通管理员可以管理本Channel的关注列表。
 样例：
 ```
 addadmin @IHCIAH_CHANNEL ihciah
@@ -57,7 +57,7 @@ addfollow @IHCIAH_CHANNEL twitter cchaai
 ## 更新频率控制
 默认更新频率为 10 分钟。即每 10 分钟，对每个 channel，每个网站，每个关注用户做一次请求，所以总的请求次数为`channel * site * user`，请注意 Twitter 和 Tumblr 的 API 请求限制，如 Tumblr 的限制为每小时1000次请求，每天5000次请求。
 
-你可以使用指令 `setinterval @channel_id site_name t` 控制指定channel指定site的更新频率，`t`为更新间隔秒数。样例：
+你可以使用指令 `setinterval @channel_id site_name t` 控制指定的 channel 指定的 site 的更新频率，`t`为更新间隔秒数。样例：
 ```
 setinterval @IHCIAH_CHANNEL twitter 500
 ```
@@ -68,7 +68,7 @@ setinterval @IHCIAH_CHANNEL twitter 500
 goback @IHCIAH_CHANNEL twitter 3600
 ```
 
-## 守护进行(Linux)
+## 守护运行(Linux)
 安装 `supervisor` ，并将修改后的 [`bot.conf`](https://github.com/ihciah/tg_channel_bot/blob/master/bot.conf) 放在 `/etc/supervisor/conf.d` 中，然后 `sudo supervisorctl reload`。
 
 ## 声明
