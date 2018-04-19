@@ -37,19 +37,19 @@ Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr �
 - 在bot中添加 Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的 Channel 的ID（t.me/@channel_id）。**在这一步之前，务必先将 Bot 添加为 Channel 管理员**。
 样例：
 ```
-addchannel @IHCIAH_CHANNEL
+addchannel @test_channel
 ```
 
 - 给指定 Channel 添加普通管理员： 需超级管理员权限。指令为 `addadmin @channel_id username`，其中`username`是待添加的管理员的用户名，开头无`@`。普通管理员可以管理本Channel的关注列表。
 样例：
 ```
-addadmin @IHCIAH_CHANNEL ihciah
+addadmin @test_channel ihciah
 ```
 
 - 添加关注： 普通/超级管理员。指令为 `addfollow @channel_id site_name user_name`，其中`site_name`是预设的网站名, 可选: `twitter`, `tumblr`；`user_name` 即对应网站的用户名。
 样例：
 ```
-addfollow @IHCIAH_CHANNEL twitter cchaai
+addfollow @test_channel twitter cchaai
 ```
 
 除这些指令外，还可以使用 `delchannel` 删除 channel，`deladmin` 删除普通管理员，`delfollow` 删除关注；`listchannel`, `listadmin`, `listfollow` 分别可以列出 channel，普通管理员和关注用户。
@@ -59,13 +59,13 @@ addfollow @IHCIAH_CHANNEL twitter cchaai
 
 你可以使用指令 `setinterval @channel_id site_name t` 控制指定的 channel 指定的 site 的更新频率，`t`为更新间隔秒数。样例：
 ```
-setinterval @IHCIAH_CHANNEL twitter 500
+setinterval @test_channel twitter 500
 ```
 
 ## 时光机
 如果你漏掉了什么消息，可以直接重置最后更新时间。这样可以获取该时间以后的所有消息，对调试有一些帮助。指令：`goback @channel_id site_name tback`，其中`tback`为倒退秒数。样例：
 ```
-goback @IHCIAH_CHANNEL twitter 3600
+goback @test_channel twitter 3600
 ```
 
 ## 守护运行(Linux)
@@ -73,3 +73,5 @@ goback @IHCIAH_CHANNEL twitter 3600
 
 ## 声明
 本项目禁止商业用途。如有困难请发 issue 或直接[联系我](https://t.me/ihciah)。
+
+我的Bot：[@fuliji_bot](https://t.me/fuliji_bot) ，我的Channel：[@fuliji](https://t.me/fuliji)
