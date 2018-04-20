@@ -5,7 +5,7 @@ Telegram Channel Bot 是一个支持多平台的 Telegram Channel 推送机器�
 该 Bot 支持同时维护多个 Channel，每个 Channel 都支持多个平台，每个平台支持多名关注用户。
 
 ## 安装
-直接进入 [Release 页面](https://github.com/ihciah/tg_channel_bot/releases) 下载对应平台的可执行文件，解压缩后即可运行。Linux用户需要`chmod +x tg_channel_bot`添加可执行位。
+直接进入 [Release 页面](https://github.com/ihciah/tg_channel_bot/releases/latest) 下载对应平台的可执行文件，解压缩后即可运行。Linux用户需要`chmod +x tg_channel_bot`添加可执行位。
 
 ## 配置
 配置文件样例见[`config_example.json`](https://github.com/ihciah/tg_channel_bot/blob/master/config_example.json)，只需修改该文件即可。
@@ -73,5 +73,3 @@ goback @test_channel twitter 3600
 
 ## 声明
 本项目禁止商业用途。如有困难请发 issue 或直接[联系我](https://t.me/ihciah)。
-
-我的Bot：[@fuliji_bot](https://t.me/fuliji_bot) ，我的Channel：[@fuliji](https://t.me/fuliji)
