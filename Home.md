@@ -1,8 +1,8 @@
-Telegram Channel Bot 是一个支持多平台的 Telegram Channel 推送机器人。
+Telegram Channel Bot 是一个支持多平台的 Telegram Channel/User/Group 推送机器人。
 
-使用该 Bot 可以轻松将任意的 Twitter、Tumblr 等平台用户消息流聚合至 Telegram 频道中。
+使用该 Bot 可以轻松将任意的 Twitter、Tumblr 等平台用户消息流聚合至 Telegram 频道/用户/群组中。
 
-该 Bot 支持同时维护多个 Channel，每个 Channel 都支持多个平台，每个平台支持多名关注用户。
+该 Bot 支持同时推送消息至多个**频道/用户/群组(下称“聊天”)**，每个聊天都支持多个平台，每个平台支持多名关注用户。
 
 ## 安装
 直接进入 [Release 页面](https://github.com/ihciah/tg_channel_bot/releases/latest) 下载对应平台的可执行文件，解压缩后即可运行。Linux用户需要`chmod +x tg_channel_bot`添加可执行位。
@@ -34,10 +34,13 @@ Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr �
 ## 控制
 程序运行之后可以接受控制命令。
 
-- 在bot中添加 Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的 Channel 的ID（t.me/@channel_id）。**在这一步之前，务必先将 Bot 添加为 Channel 管理员**。
+- 获取 Chat ID：在要获取ID的聊天中(私聊/群聊)发送`/id`。请注意，当 Bot 开启 Privacy Mode 时，需要在群组中额外 @bot 才能获得结果。该 Chat ID 可以替代下文的所有 `@channel_id`，对应地，Bot 推送的目的地会变更为 Chat ID 所对应的私聊或群聊。
+
+- 在bot中添加 Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的 Channel 的ID（t.me/@channel_id）。**在这一步之前，务必先将 Bot 添加为 Channel 管理员**。当然`@channel_id`并不局限于 Channel，你可以将`@channel_id`替换为`Chat ID`(数字，无`@`符号)。
 样例：
 ```
 addchannel @test_channel
+addchannel 1234567890
 ```
 
 - 给指定 Channel 添加普通管理员： 需超级管理员权限。指令为 `addadmin @channel_id username`，其中`username`是待添加的管理员的用户名，开头无`@`。普通管理员可以管理本Channel的关注列表。
