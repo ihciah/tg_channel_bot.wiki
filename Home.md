@@ -34,7 +34,7 @@ Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr �
 ## 控制
 程序运行之后可以接受控制命令。
 
-- 获取 Chat ID：在要获取ID的聊天中(私聊/群聊)发送`/id`。请注意，当 Bot 开启 Privacy Mode 时，需要在群组中额外 @bot 才能获得结果。该 Chat ID 可以替代下文的所有 `@channel_id`，对应地，Bot 推送的目的地会变更为 Chat ID 所对应的私聊或群聊。
+- 获取 Chat ID：在要获取ID的聊天中(私聊/群聊)发送`/id`。请注意，当 Bot 开启 Privacy Mode 时，需要在群组中额外 @bot 才能获得结果，即 `/id @your_bot` 。该 Chat ID 可以替代下文的所有 `@channel_id`，对应地，Bot 推送的目的地会变更为 Chat ID 所对应的私聊或群聊。
 
 - 在bot中添加 Channel：需超级管理员权限。指令为 `addchannel @channel_id`，其中`@channel_id`是以`@`开头的你的 Channel 的ID（t.me/@channel_id）。**在这一步之前，务必先将 Bot 添加为 Channel 管理员**。当然`@channel_id`并不局限于 Channel，你可以将`@channel_id`替换为`Chat ID`(数字，无`@`符号)。
 样例：
