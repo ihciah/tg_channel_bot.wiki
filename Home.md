@@ -10,7 +10,7 @@ Telegram Channel Bot 是一个支持多平台的 Telegram Channel/User/Group 推
 ## 配置
 配置文件样例见[`config_example.json`](https://github.com/ihciah/tg_channel_bot/blob/master/config_example.json)，只需修改该文件即可。
 
-Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr 推送也需要 [申请 Tumblr API](https://www.tumblr.com/oauth/apps)。
+Twitter 推送需要 [申请 Twitter API 并获取 Token](https://apps.twitter.com/) ，Tumblr 推送也需要 [申请 Tumblr API](https://www.tumblr.com/oauth/apps) 和 [获取 Token](https://api.tumblr.com/console/calls/user/info)(打开链接授权后Show Keys)
 
 配置文件字段说明：
 - `token`: Telegram Bot Token。使用你个人的Telegram账号向 [@BotFather](https://t.me/BotFather) 发起聊天即可申请。
@@ -24,7 +24,10 @@ Twitter 推送需要 [申请 Twitter API](https://apps.twitter.com/) ，Tumblr �
         - `consumer_key`: 在 Keys and Access Tokens 页面中生成。
         - `consumer_secret`: 在 Keys and Access Tokens 页面中生成。
     - `tumblr`
-        - `oauth_consumer_key`: 你申请到的 Tumblr OAuth Consumer Key
+        - `consumer_key`: 你申请到的 Tumblr OAuth Consumer Key
+        - `consumer_secret`: 你申请到的 Tumblr OAuth Consumer Secret
+        - `access_token`: [获取 Token](https://api.tumblr.com/console/calls/user/info)
+        - `access_token_secret`: [获取 Token Secret](https://api.tumblr.com/console/calls/user/info)
 
 ## 使用
 配置文件修改完成后，可以改名为 `config.json`，然后放在程序同目录中，直接运行程序即可。
@@ -72,7 +75,7 @@ goback @test_channel twitter 3600
 ```
 
 ## 黑名单
-缓存数据库默认7天有效，这期间重复图片/视频不会被发送。如果你讨厌的图片每隔7天出现一次，那么你可以将它直接转发给Bot，Bot会将其永久拉黑。
+缓存数据库默认7天有效，这期间重复图片/视频不会被发送。如果你讨厌的图片每隔7天出现一次，那么你可以将它(单个图片)直接转发给Bot，Bot会将其永久拉黑。
 
 ## 守护运行(Linux)
 安装 `supervisor` ，并将修改后的 [`bot.conf`](https://github.com/ihciah/tg_channel_bot/blob/master/bot.conf) 放在 `/etc/supervisor/conf.d` 中，然后 `sudo supervisorctl reload`。
