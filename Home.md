@@ -71,6 +71,9 @@ setinterval @test_channel twitter 500
 goback @test_channel twitter 3600
 ```
 
+## 黑名单
+缓存数据库默认7天有效，这期间重复图片/视频不会被发送。如果你讨厌的图片每隔7天出现一次，那么你可以将它直接转发给Bot，Bot会将其永久拉黑。
+
 ## 守护运行(Linux)
 安装 `supervisor` ，并将修改后的 [`bot.conf`](https://github.com/ihciah/tg_channel_bot/blob/master/bot.conf) 放在 `/etc/supervisor/conf.d` 中，然后 `sudo supervisorctl reload`。
 
